@@ -157,6 +157,16 @@ body {
     cursor: pointer;
 }
 
+.remover img {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+}
+
+.remover:hover img {
+    filter: brightness(0) saturate(100%) invert(16%) sepia(96%) saturate(5700%) hue-rotate(355deg) brightness(95%);
+}
+
 /* CONTEÚDO DO PRODUTO */
 
 .produto-conteudo {

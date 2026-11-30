@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>3D: Carrinho</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -24,17 +25,15 @@
         </form>
 
         <div class="header-actions">
-            <a href="index.html" class="header-icon" aria-label="Carrinho">
-                <a href="/carrinho" class="header-icon">
-                    <img src="assets/cart.png" alt="Carrinho">
-                </a>
+
+            <a href="/carrinho" class="header-icon" aria-label="Carrinho">
+                <img src="assets/cart.png" alt="Carrinho">
             </a>
 
-            <a href="#" class="header-avatar" aria-label="Perfil do usuário">
-                <a href="/perfil" class="header-avatar">
-                    <img src="assets/user.png" alt="Perfil">
-                </a>
+            <a href="/perfil" class="header-avatar" aria-label="Perfil">
+                <img src="assets/user.png" alt="Perfil">
             </a>
+
         </div>
 
     </header>
@@ -43,12 +42,14 @@
 
         <section class="lista-produtos" aria-label="Produtos no carrinho">
 
-            <article class="produto">
+            <article class="produto" data-id="vaso">
 
                 <div class="produto-cabecalho">
                     <span class="indicador"></span>
                     <h2>DECORAÇÃO PARA QUARTO MINIMALISTA</h2>
-                    <button class="remover" type="button" aria-label="Remover produto">♜</button>
+                    <button class="remover" type="button" aria-label="Remover produto">
+                        <img src="assets/remover.png" alt="">
+                    </button>
                 </div>
 
                 <div class="produto-conteudo">
@@ -81,12 +82,14 @@
 
             </article>
 
-            <article class="produto">
+            <article class="produto" data-id="peca">
 
                 <div class="produto-cabecalho">
                     <span class="indicador"></span>
                     <h2>PEÇA INDUSTRIAL PARA LIGAS HIDRÁULICAS</h2>
-                    <button class="remover" type="button" aria-label="Remover produto">♜</button>
+                    <button class="remover" type="button" aria-label="Remover produto">
+                        <img src="assets/remover.png" alt="">
+                    </button>
                 </div>
 
                 <div class="produto-conteudo">
@@ -128,19 +131,19 @@
 
                 <h3>Revise seus produtos</h3>
 
-                <div class="resumo-produto">
+                <div class="resumo-produto" data-id="vaso">
                     <span>Decoração para quarto minimalista</span>
-                    <span>R$ 65,00</span>
+                    <span class="valor-produto">R$ 65,00</span>
                 </div>
 
-                <div class="resumo-produto">
+                <div class="resumo-produto" data-id="peca">
                     <span>Peça industrial para ligas hidráulicas</span>
-                    <span>R$ 255,00</span>
+                    <span class="valor-produto">R$ 255,00</span>
                 </div>
 
                 <div class="resumo-total">
                     <strong>TOTAL</strong>
-                    <strong>R$ 320,00</strong>
+                    <strong class="valor-total">R$ 320,00</strong>
                 </div>
 
                 <a href="../checkout/index.html" class="checkout">
