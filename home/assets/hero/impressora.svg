@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" role="img" aria-label="Ilustração de uma impressora 3D">
+  <defs>
+    <linearGradient id="azul" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c82f2"/>
+      <stop offset="1" stop-color="#2149b8"/>
+    </linearGradient>
+    <linearGradient id="interior" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9f1ff"/>
+      <stop offset="1" stop-color="#b9cdf0"/>
+    </linearGradient>
+    <linearGradient id="laranja" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb23d"/>
+      <stop offset="1" stop-color="#f07a12"/>
+    </linearGradient>
+    <filter id="sombra" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0b2a3a" flood-opacity=".35"/>
+    </filter>
+  </defs>
+
+  <!-- estrelas -->
+  <path d="M440 40l11 24 26 3-19 18 5 26-23-13-23 13 5-26-19-18 26-3z" fill="#ffd23f" stroke="#e6a800" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M488 118l6 13 14 2-10 10 3 14-13-7-13 7 3-14-10-10 14-2z" fill="#ffd23f" stroke="#e6a800" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <g filter="url(#sombra)">
+    <!-- base -->
+    <rect x="70" y="318" width="380" height="82" rx="22" fill="url(#azul)"/>
+    <rect x="70" y="318" width="380" height="14" rx="7" fill="#fff" opacity=".18"/>
+
+    <!-- painel de controle -->
+    <rect x="318" y="335" width="112" height="52" rx="10" fill="#142a66"/>
+    <rect x="326" y="342" width="52" height="16" rx="4" fill="#7ff0c0"/>
+    <circle cx="340" cy="374" r="6" fill="#ffd23f"/>
+    <circle cx="360" cy="374" r="6" fill="#ff5d5d"/>
+    <circle cx="380" cy="374" r="6" fill="#ffffff"/>
+    <rect x="392" y="342" width="30" height="38" rx="6" fill="#1f3c8f"/>
+    <circle cx="407" cy="355" r="5" fill="#ffb23d"/>
+    <circle cx="407" cy="370" r="5" fill="#ffb23d"/>
+
+    <!-- moldura -->
+    <rect x="90" y="60" width="340" height="270" rx="26" fill="url(#azul)"/>
+    <rect x="116" y="86" width="288" height="226" rx="14" fill="url(#interior)"/>
+
+    <!-- eixo e carro -->
+    <rect x="116" y="112" width="288" height="12" rx="6" fill="#2149b8"/>
+    <rect x="224" y="100" width="72" height="36" rx="8" fill="url(#laranja)"/>
+    <rect x="248" y="136" width="24" height="26" rx="4" fill="#2149b8"/>
+    <path d="M254 162h12l-6 14z" fill="#ffd23f"/>
+
+    <!-- mesa e peça -->
+    <rect x="144" y="268" width="232" height="14" rx="5" fill="#2149b8"/>
+    <rect x="224" y="196" width="72" height="72" rx="8" fill="#ff6fa8"/>
+    <rect x="224" y="196" width="72" height="14" rx="6" fill="#fff" opacity=".35"/>
+    <path d="M236 214h48M236 230h48M236 246h48" stroke="#d8447f" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- parafusos -->
+    <circle cx="106" cy="76" r="5" fill="#ffd23f"/>
+    <circle cx="414" cy="76" r="5" fill="#ffd23f"/>
+    <circle cx="106" cy="314" r="5" fill="#ffd23f"/>
+    <circle cx="414" cy="314" r="5" fill="#ffd23f"/>
+
+    <!-- carretel -->
+    <circle cx="62" cy="190" r="46" fill="url(#laranja)"/>
+    <circle cx="62" cy="190" r="30" fill="#ffd9a0"/>
+    <circle cx="62" cy="190" r="12" fill="#2149b8"/>
+  </g>
+</svg>

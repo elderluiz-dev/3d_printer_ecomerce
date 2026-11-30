@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D:Home</title>
+    <link rel="icon" href="../global/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="app-header">
+
+        <a href="/" class="app-header__icon-btn" aria-label="Início">
+            <img src="assets/header/home.png" alt="" width="38" height="38">
+        </a>
+
+        <form class="app-header__search" action="/buscar" method="get">
+            <input
+                type="text"
+                name="q"
+                class="app-header__search-input"
+                placeholder="PESQUISAR"
+                aria-label="Pesquisar"
+            />
+
+            <button type="submit" class="app-header__search-btn" aria-label="Buscar">
+                <img src="assets/header/search.png" alt="" width="24" height="24">
+            </button>
+        </form>
+
+        <div class="app-header__actions">
+
+            <a href="/carrinho" class="app-header__icon-btn" aria-label="Carrinho">
+                <img src="assets/header/cart.png" alt="" width="34" height="34">
+            </a>
+
+            <a href="/perfil" class="app-header__avatar" aria-label="Perfil do usuário">
+                <img src="assets/header/user.png" alt="" width="48" height="48">
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero__container">
+                <div class="hero__text">
+                    <h1 class="hero__title">Dê vida<br>à sua ideia</h1>
+                    <p class="hero__subtitle">
+                        Impressão 3D personalizada<br>e sob medida
+                    </p>
+                </div>
+
+                <img
+                    class="hero__image"
+                    src="assets/hero/impressora.svg"
+                    alt="Impressora 3D"
+                    width="520"
+                    height="440"
+                >
+            </div>
+        </section>
+
+        <!-- Categorias principais -->
+        <section class="categories reveal" aria-label="Categorias">
+            <div class="section-container categories__grid">
+
+                <a class="category-card" href="../pesquisa/index.html">
+                    <img
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9ZPl48Rs30nfUlZ3WLPeilaoq3x8htJuNhYFgZAKy24I_zMaNi0-AIKE4NLPOdK6RaZcs1GV7ra13sz5ihgouIIfcnB8YVydtIkKzbwtzYEvrRGdfBKOVXRO2iVlEg9kkyrv-KEpNwxJzfeAHoFQUoQ_HKgK_xEj6y4kN_RgP4oCdznEwZrEbJ3TRa4d4N3rCZbU_TtInwjOZr3QU2QZfzsqkZ5fDBwMbBFWt_e9Y"
+                        alt=""
+                        loading="lazy"
+                    >
+                    <div class="card-overlay">
+                        <h2>Miniaturas &amp; Action Figures</h2>
+                        <p>Colecionáveis e personagens com acabamento detalhado</p>
+                    </div>
+                </a>
+
+                <a class="category-card" href="../pesquisa/index.html">
+                    <img src="assets/products/peca-industrial.png" alt="" loading="lazy">
+                    <div class="card-overlay">
+                        <h2>Peças Industriais &amp; Protótipos</h2>
+                        <p>Resistência e precisão para projetos técnicos</p>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Ver tudo -->
+        <section class="featured reveal" aria-label="Destaques">
+            <div class="section-container">
+
+                <a class="featured__link" href="../pesquisa/index.html">Ver tudo</a>
+
+                <div class="featured__panel">
+                    <div class="featured__grid">
+
+                        <a class="product-card product-card--tall" href="../produto/index.html">
+                            <img
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9ZPl48Rs30nfUlZ3WLPeilaoq3x8htJuNhYFgZAKy24I_zMaNi0-AIKE4NLPOdK6RaZcs1GV7ra13sz5ihgouIIfcnB8YVydtIkKzbwtzYEvrRGdfBKOVXRO2iVlEg9kkyrv-KEpNwxJzfeAHoFQUoQ_HKgK_xEj6y4kN_RgP4oCdznEwZrEbJ3TRa4d4N3rCZbU_TtInwjOZr3QU2QZfzsqkZ5fDBwMbBFWt_e9Y"
+                                alt="Dragão Multifaces impresso em 3D"
+                                loading="lazy"
+                            >
+                            <div class="card-overlay">
+                                <h3>Dragão Multifaces</h3>
+                                <div class="card-info"><span>R$ 75,00</span><span>★ 5.0</span></div>
+                            </div>
+                        </a>
+
+                        <a class="product-card product-card--tall" href="../produto/index.html">
+                            <img src="assets/products/capa-celular.png" alt="Capa de celular com padrão colorido" loading="lazy">
+                            <div class="card-overlay">
+                                <h3>Capa Geométrica</h3>
+                                <div class="card-info"><span>R$ 45,00</span><span>★ 4.9</span></div>
+                            </div>
+                        </a>
+
+                        <a class="product-card product-card--tall" href="../produto/index.html">
+                            <img
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA77LoA99O_MZN0LolgzYpIvCnpEbL7cURyRwg-Q441iybBkRXlMQ-2IjO6JhA_yLjSSoFfihx4ueOfERQYOUvOYjlr2xkX0pa9xFcDoYPX6gIodQRkJE8hXtr7-K0ygU9mIlTNo8LsZZTzXDt7fb926RUgYH4S2URB5Vy3_cGueZeeN8cvAs3OnsJLE0B_qp_vjfObVJM-wLVnLCig3BxidfEYWTRcGOBladGz0b8g"
+                                alt="Cubo de engrenagens mecânicas"
+                                loading="lazy"
+                            >
+                            <div class="card-overlay">
+                                <h3>Protótipo Mecânico</h3>
+                                <div class="card-info"><span>R$ 95,00</span><span>★ 4.9</span></div>
+                            </div>
+                        </a>
+
+                        <a class="product-card product-card--tall" href="../produto/index.html">
+                            <img src="assets/products/vaso-decorativo.png" alt="Vaso decorativo minimalista" loading="lazy">
+                            <div class="card-overlay">
+                                <h3>Vaso Decorativo</h3>
+                                <div class="card-info"><span>R$ 65,00</span><span>★ 4.6</span></div>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Mais produtos -->
+        <section class="more reveal" aria-label="Mais produtos">
+            <div class="section-container">
+
+                <h2 class="section-title">Mais produtos</h2>
+
+                <div class="more__wide">
+
+                    <a class="category-card category-card--dark" href="../pesquisa/index.html">
+                        <img src="assets/products/peca-industrial.png" alt="" loading="lazy" style="object-position: 50% 30%;">
+                        <div class="card-overlay">
+                            <h2>Cosplay &amp; Props</h2>
+                            <p>Réplicas e acessórios sob medida para o seu personagem</p>
+                        </div>
+                    </a>
+
+                    <a class="category-card" href="../pesquisa/index.html">
+                        <img src="assets/products/arte-parede.png" alt="" loading="lazy">
+                        <div class="card-overlay">
+                            <h2>Decoração</h2>
+                            <p>Peças únicas para deixar qualquer ambiente com personalidade</p>
+                        </div>
+                    </a>
+
+                </div>
+
+                <div class="more__grid">
+
+                    <a class="product-card" href="../produto/index.html">
+                        <img src="assets/products/arte-parede.png" alt="Arte para parede em relevo" loading="lazy">
+                        <div class="card-overlay">
+                            <h3>Arte para Parede</h3>
+                            <div class="card-info"><span>R$ 110,00</span><span>★ 4.8</span></div>
+                        </div>
+                    </a>
+
+                    <a class="product-card" href="../produto/index.html">
+                        <img src="assets/products/grip-controle.png" alt="Grip de controle colorido" loading="lazy">
+                        <div class="card-overlay">
+                            <h3>Grip de Controle</h3>
+                            <div class="card-info"><span>R$ 35,00</span><span>★ 4.8</span></div>
+                        </div>
+                    </a>
+
+                    <a class="product-card" href="../produto/index.html">
+                        <img src="assets/products/peca-industrial.png" alt="Peça industrial reforçada" loading="lazy">
+                        <div class="card-overlay">
+                            <h3>Peça Reforçada</h3>
+                            <div class="card-info"><span>R$ 85,00</span><span>★ 4.7</span></div>
+                        </div>
+                    </a>
+
+                    <a class="product-card" href="../produto/index.html">
+                        <img
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-hFcjKJ5Uc91c43Shj4xN1S9SiOcsFObFdNR2dEpzkB0OtjsupyPkrCmatEKupLUS8-FRRq5XWaOocEIPZjJ_8vLnl_iBLVzI7SeTdC2Z4wwIfU6nlNMSTLOl7tGpjt86gqaS53xjPQDDxvjITiAMKb_ezJfAcU-IzTFJVDGocANzqYp5qJAX8RCgRfB5ucGZ9NwEgkgG6-V1m86BNm02-LKp-0DKoA5eksWhPhmN"
+                            alt="Modelo arquitetônico de maquete moderna"
+                            loading="lazy"
+                        >
+                        <div class="card-overlay">
+                            <h3>Modelo Arquitetônico</h3>
+                            <div class="card-info"><span>R$ 120,00</span><span>★ 4.7</span></div>
+                        </div>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
