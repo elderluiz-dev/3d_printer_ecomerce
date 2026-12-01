@@ -301,6 +301,40 @@ body {
     background-color: #74d9b0;
 }
 
+.carrinho-vazio {
+    text-align: center;
+    padding: 50px 20px;
+    background: white;
+    border-radius: 12px;
+}
+
+.carrinho-vazio h2 {
+    margin-bottom: 12px;
+}
+
+.carrinho-vazio p {
+    margin-bottom: 20px;
+}
+
+.voltar-compras {
+    display: inline-block;
+    padding: 12px 20px;
+    background: var(--cor-principal);
+    color: #000;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.checkout.desabilitado {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+[hidden] {
+    display: none !important;
+}
+
 /* TELAS MENORES */
 
 @media (max-width: 750px) {
