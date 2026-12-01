@@ -1,5 +1,7 @@
 
 const produtos = document.querySelectorAll(".produto");
+const carrinhoVazio = document.querySelector(".carrinho-vazio");
+const checkout = document.querySelector(".checkout");
 
 function formatarPreco(valor) {
     return valor.toLocaleString("pt-BR", {
@@ -38,6 +40,15 @@ function atualizarTotal() {
 
     document.querySelector(".valor-total").textContent =
         formatarPreco(total);
+    const vazio = [...produtos].every(produto => !produto.isConnected);
+
+    carrinhoVazio.hidden = !vazio;
+    checkout.classList.toggle("desabilitado", vazio);
+    if (vazio) {
+        checkout.removeAttribute("href");
+    } else {
+        checkout.setAttribute("href", "../checkout/index.html");
+    }
 }
 
 produtos.forEach(produto => {
