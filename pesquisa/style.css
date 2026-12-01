@@ -156,6 +156,7 @@ p {
     column-gap: 80px;
     row-gap: 80px;
     margin-top: 50px;
+    align-self: flex-start;
 }
 button{
   margin-top: 2px;
@@ -178,6 +179,7 @@ button:hover{
 }
 #meu-label{
   color: var(--cor-terciária);
+  margin: 0px;
 }
 #ordenar{
   color: var(--cor-terciária);
@@ -193,6 +195,14 @@ button:hover{
   justify-content: flex-end;
   align-items: center;
   gap: 8px;
+  width: 100%;
+  padding-right: 40px;
+}
+.conteudo{
+  display:flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
 }
 /*NÃO MEXER*/
 /* Container Principal do Header */
