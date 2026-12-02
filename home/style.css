@@ -516,3 +516,6 @@ body {
     margin-left: 6px;
   }
 }
+
+.app-header__search-input { display: flex; align-items: center; color: #617069; }
+.app-header__avatar { padding: 0; border: 0; background: transparent; }

@@ -77,6 +77,7 @@ p {
   font-size: 14px;
 }
 .card {
+  text-decoration: none;
   margin-top: 40px;
   position: relative;
   display: flex;
@@ -338,3 +339,6 @@ button:hover{
 .app-header__avatar:hover {
   transform: scale(1.05);
 }
+
+.app-header__search-input { display: flex; align-items: center; color: #617069; }
+.app-header__avatar { padding: 0; border: 0; background: transparent; }

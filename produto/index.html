@@ -11,33 +11,27 @@
 
     <header class="app-header">
 
-        <a href="/" class="app-header__icon-btn" aria-label="Início">
+        <a href="../home/index.html" class="app-header__icon-btn" aria-label="Início">
             <img src="assets/header/home.png" alt="" width="38" height="38">
         </a>
 
-        <form class="app-header__search" action="/buscar" method="get">
-            <input
-                type="text"
-                name="q"
-                class="app-header__search-input"
-                placeholder="PESQUISAR"
-                aria-label="Pesquisar"
-            />
+        <div class="app-header__search">
+            <span class="app-header__search-input">PESQUISAR</span>
 
-            <button type="submit" class="app-header__search-btn" aria-label="Buscar">
+            <a href="../pesquisa/index.html" class="app-header__search-btn" aria-label="Buscar">
                 <img src="assets/header/search.png" alt="" width="24" height="24">
-            </button>
-        </form>
+            </a>
+        </div>
 
         <div class="app-header__actions">
 
-            <a href="/carrinho" class="app-header__icon-btn" aria-label="Carrinho">
+            <a href="../carrinho/index.html" class="app-header__icon-btn" aria-label="Carrinho">
                 <img src="assets/header/cart.png" alt="" width="34" height="34">
             </a>
 
-            <a href="/perfil" class="app-header__avatar" aria-label="Perfil do usuário">
+            <button type="button" class="app-header__avatar" aria-label="Perfil do usuário">
                 <img src="assets/header/user.png" alt="" width="48" height="48">
-            </a>
+            </button>
 
         </div>
     </header>
@@ -48,28 +42,28 @@
                 <div class="product-layout">
 
                     <div class="product-thumbnails">
-                        <button class="thumbnail active" type="button">
+                        <button class="thumbnail" type="button" onclick="mudarFoto(1)">
                             <img
                                 src="assets/product/preview1.png"
                                 alt="Miniatura 1 - Vaso Facetado"
                             >
                         </button>
 
-                        <button class="thumbnail" type="button">
+                        <button class="thumbnail" type="button" onclick="mudarFoto(2)">
                             <img
                                 src="assets/product/preview2.png"
                                 alt="Miniatura 2 - Vaso Facetado"
                             >
                         </button>
 
-                        <button class="thumbnail" type="button">
+                        <button class="thumbnail" type="button" onclick="mudarFoto(3)">
                             <img
                                 src="assets/product/preview3.png"
                                 alt="Miniatura 3 - Vaso Facetado"
                             >
                         </button>
 
-                        <button class="thumbnail" type="button">
+                        <button class="thumbnail" type="button" onclick="mudarFoto(4)">
                             <img
                                 src="assets/product/preview4.png"
                                 alt="Miniatura 4 - Vaso Facetado"
@@ -78,8 +72,8 @@
                     </div>
 
                     <div class="product-image">
-                        <img
-                            src="assets/product/main_photo.png"
+                        <img id="foto-principal"
+                            src="assets/product/main_photo1.png"
                             alt="Vaso Decorativo Geométrico Branco Minimalista 3D"
                         >
                     </div>
@@ -113,13 +107,13 @@
                             </div>
 
                             <div class="purchase-buttons">
-                                <button class="buy-button" type="button">
+                                <a class="buy-button" href="../checkout/index.html">
                                     Comprar Agora
-                                </button>
+                                </a>
 
-                                <button class="cart-button" type="button">
+                                <a class="cart-button" href="../carrinho/index.html">
                                     Adicionar ao Carrinho
-                                </button>
+                                </a>
                             </div>
                         </div>
                     </aside>
@@ -170,7 +164,7 @@
 
                 <div class="products-grid">
 
-                    <a class="product-card" href="#">
+                    <a class="product-card" href="../produto/index.html">
                         <div class="card-image">
                             <img
                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9ZPl48Rs30nfUlZ3WLPeilaoq3x8htJuNhYFgZAKy24I_zMaNi0-AIKE4NLPOdK6RaZcs1GV7ra13sz5ihgouIIfcnB8YVydtIkKzbwtzYEvrRGdfBKOVXRO2iVlEg9kkyrv-KEpNwxJzfeAHoFQUoQ_HKgK_xEj6y4kN_RgP4oCdznEwZrEbJ3TRa4d4N3rCZbU_TtInwjOZr3QU2QZfzsqkZ5fDBwMbBFWt_e9Y"
@@ -188,7 +182,7 @@
                         </div>
                     </a>
 
-                    <a class="product-card" href="#">
+                    <a class="product-card" href="../produto/index.html">
                         <div class="card-image">
                             <img
                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4dSpuq6zGo18FmVb1Vuqx7bZufoKdOd97-imY3SSQLDGWaESQdd4PR_U7F65uHaEP5lFu1bIu7Pn7NMWeIbERgrZfdUbUnIr66ljpI1sWnbUqB9bwKprxjoAKJNDIsIp21XV9U5VIP71uoydtatDfFzHkMp8ZEYE5QI-qvw8kfaEiNZgKvmeSDxx3xf04lnBxHC1Fn7VhwJgkmH966h0smGrZeqFhRtg9W4GULXkn"
@@ -206,7 +200,7 @@
                         </div>
                     </a>
 
-                    <a class="product-card" href="#">
+                    <a class="product-card" href="../produto/index.html">
                         <div class="card-image">
                             <img
                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuA77LoA99O_MZN0LolgzYpIvCnpEbL7cURyRwg-Q441iybBkRXlMQ-2IjO6JhA_yLjSSoFfihx4ueOfERQYOUvOYjlr2xkX0pa9xFcDoYPX6gIodQRkJE8hXtr7-K0ygU9mIlTNo8LsZZTzXDt7fb926RUgYH4S2URB5Vy3_cGueZeeN8cvAs3OnsJLE0B_qp_vjfObVJM-wLVnLCig3BxidfEYWTRcGOBladGz0b8g"
@@ -224,7 +218,7 @@
                         </div>
                     </a>
 
-                    <a class="product-card" href="#">
+                    <a class="product-card" href="../produto/index.html">
                         <div class="card-image">
                             <img
                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-hFcjKJ5Uc91c43Shj4xN1S9SiOcsFObFdNR2dEpzkB0OtjsupyPkrCmatEKupLUS8-FRRq5XWaOocEIPZjJ_8vLnl_iBLVzI7SeTdC2Z4wwIfU6nlNMSTLOl7tGpjt86gqaS53xjPQDDxvjITiAMKb_ezJfAcU-IzTFJVDGocANzqYp5qJAX8RCgRfB5ucGZ9NwEgkgG6-V1m86BNm02-LKp-0DKoA5eksWhPhmN"
@@ -246,6 +240,8 @@
             </div>
         </section>
     </main>
+
+    <script src="script.js" defer></script>
 
 </body>
 </html>
