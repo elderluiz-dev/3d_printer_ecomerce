@@ -9,40 +9,31 @@
   </head>
   <body>
     <header class="app-header">
-      <a href="/" class="app-header__icon-btn" aria-label="Início">
+      <a href="../home/index.html" class="app-header__icon-btn" aria-label="Início">
         <img src="assets/home.png" alt="" width="38" height="38" />
       </a>
 
-      <form class="app-header__search" action="/buscar" method="get">
-        <input
-          type="text"
-          name="q"
-          class="app-header__search-input"
-          placeholder="PESQUISAR"
-          aria-label="Pesquisar"
-        />
+      <div class="app-header__search">
+        <span class="app-header__search-input">PESQUISAR</span>
 
-        <button
-          type="submit"
+        <a href="../pesquisa/index.html"
           class="app-header__search-btn"
           aria-label="Buscar"
         >
           <img src="assets/search.png" alt="" width="24" height="24" />
-        </button>
-      </form>
+        </a>
+      </div>
 
       <div class="app-header__actions">
-        <a href="/carrinho" class="app-header__icon-btn" aria-label="Carrinho">
+        <a href="../carrinho/index.html" class="app-header__icon-btn" aria-label="Carrinho">
           <img src="assets/cart.png" alt="" width="34" height="34" />
         </a>
 
-        <a
-          href="/perfil"
-          class="app-header__avatar"
+        <button type="button" class="app-header__avatar"
           aria-label="Perfil do usuário"
         >
           <img src="assets/user.png" alt="" width="48" height="48" />
-        </a>
+        </button>
       </div>
     </header>
 
@@ -65,7 +56,7 @@
           </select>
         </div>
         <div class="tudo" id="lista-produtos">
-          <div class="card">
+          <a class="card" href="../produto/index.html">
             <img src="imagens/Rectangle 41.png" alt="" />
             <h3>Grip de controle - pegada fechada</h3>
 
@@ -75,9 +66,9 @@
             </div>
 
             <p class="preço">R$ 35,00</p>
-          </div>
+          </a>
 
-          <div class="card">
+          <a class="card" href="../produto/index.html">
             <img src="imagens/Rectangle 29.png" alt="" />
             <h3>Capa para celular - diversas cores</h3>
 
@@ -87,9 +78,9 @@
             </div>
 
             <p class="preço">R$45,00</p>
-          </div>
+          </a>
 
-          <div class="card">
+          <a class="card" href="../produto/index.html">
             <img src="imagens/Rectangle 31.png" alt="" />
             <h3>Vaso decorativo-decoração minimalista</h3>
             <div class="avaliacao">
@@ -97,8 +88,8 @@
               <p>4,8</p>
             </div>      
             <p class="preço">R$65,00</p>
-          </div>
-          <div class="card">
+          </a>
+          <a class="card" href="../produto/index.html">
             <img src="imagens/Rectangle 42.png" alt="" />
             <h3>Peça industrial - material reforçado</h3>
             <div class="avaliacao">
@@ -106,8 +97,8 @@
               <p>4,7</p>
             </div>
             <p class="preço">R$85,00</p>
-          </div>
-          <div class="card">
+          </a>
+          <a class="card" href="../produto/index.html">
             <img src="imagens/Rectangle agora.png" alt="">
             <h3>Dragão miniatura - figura decorativa</h3>
             <div class="avaliacao">
@@ -115,8 +106,8 @@
               <p>4,6</p>
             </div>
             <p class="preço">R$89,90</p>
-          </div>
-          <div class="card">
+          </a>
+          <a class="card" href="../produto/index.html">
             <img src="imagens/Rectangle 40.png" alt="">
             <h3>Arte na parede-decoração moderna</h3>
             <div class="avaliacao">
@@ -124,7 +115,7 @@
               <p>4,9</p>
             </div>
             <p class="preço">R$110,00</p>
-          </div>
+          </a>
         </div>
       </div>
     </div>

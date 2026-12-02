@@ -180,7 +180,9 @@ main {
     gap: 10px;
 }
 
-.purchase-buttons button {
+.purchase-buttons a {
+    display: block;
+    text-decoration: none;
     width: 100%;
     padding: 10px 16px;
     border: none;
@@ -197,7 +199,7 @@ main {
         transform 0.15s ease;
 }
 
-.purchase-buttons button:active {
+.purchase-buttons a:active {
     transform: scale(0.95);
 }
 
@@ -211,12 +213,13 @@ main {
 }
 
 .cart-button {
-    background-color: #417d66;
-    color: #ffffff;
+    background-color: rgba(110, 231, 183, 0.5);
+    color: #171717;
+    opacity: 10;
 }
 
 .cart-button:hover {
-    background-color: #346653;
+    background-color: #34d399;
 }
 
 /* Product Description */
@@ -576,3 +579,6 @@ body {
 .app-header__avatar:hover {
   transform: scale(1.05);
 }
+
+.app-header__search-input { display: flex; align-items: center; color: #617069; }
+.app-header__avatar { padding: 0; border: 0; background: transparent; }

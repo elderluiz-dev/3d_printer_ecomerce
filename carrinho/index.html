@@ -13,26 +13,26 @@
 
     <header class="app-header">
 
-        <a href="/" class="header-icon">
+        <a href="../home/index.html" class="header-icon">
             <img src="assets/home.png" alt="Página inicial">
         </a>
 
-        <form class="header-search" action="../pesquisa/index.html" method="get">
-            <input type="text" name="q" placeholder="PESQUISAR" aria-label="Pesquisar">
-            <button type="submit" aria-label="Buscar">
+        <div class="header-search">
+            <span class="header-search-label">PESQUISAR</span>
+            <a href="../pesquisa/index.html" aria-label="Buscar">
                 <img src="assets/search.png" alt="" class="search-icon">
-            </button>
-        </form>
+            </a>
+        </div>
 
         <div class="header-actions">
 
-            <a href="/carrinho" class="header-icon" aria-label="Carrinho">
+            <a href="../carrinho/index.html" class="header-icon" aria-label="Carrinho">
                 <img src="assets/cart.png" alt="Carrinho">
             </a>
 
-            <a href="/perfil" class="header-avatar" aria-label="Perfil">
+            <button type="button" class="header-avatar" aria-label="Perfil">
                 <img src="assets/user.png" alt="Perfil">
-            </a>
+            </button>
 
         </div>
 
@@ -124,7 +124,7 @@
             <div class="carrinho-vazio" hidden>
                 <h2>SEU CARRINHO ESTÁ VAZIO</h2>
                 <p>Você ainda não adicionou produtos ao carrinho.</p>
-                <a href="/" class="voltar-compras">VOLTAR ÀS COMPRAS</a>
+                <a href="../home/index.html" class="voltar-compras">VOLTAR ÀS COMPRAS</a>
             </div>
 
         </section>
