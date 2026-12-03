@@ -140,6 +140,13 @@ body {
     transform: scale(1.05);
 }
 
+/* ELEMENTOS ESCONDIDOS DO CABEÇALHO */
+
+.app-header__search,
+.app-header__actions {
+    display: none;
+}
+
 /* CONTATO */
 
 .app-header__contact {
@@ -540,15 +547,6 @@ body {
 
     .app-header {
         padding: 0 20px;
-        gap: 8px;
-    }
-
-    .app-header__actions {
-        gap: 8px;
-    }
-
-    .app-header__contact {
-        display: none;
     }
 
     .qr-container {
@@ -556,6 +554,3 @@ body {
     }
 
 }
-
-.app-header__search-input { min-width: 0; }
-.app-header__avatar { padding: 0; border: 0; background: transparent; }
