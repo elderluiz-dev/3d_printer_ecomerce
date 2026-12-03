@@ -71,12 +71,19 @@ body {
 
 .header-search input {
     width: 100%;
+    min-width: 0;
     height: 100%;
     border: none;
     outline: none;
     background: transparent;
     font-size: 16px;
     letter-spacing: 1.5px;
+    color: #2b3831;
+}
+
+.header-search input::placeholder {
+    color: #617069;
+    opacity: 1;
 }
 
 .header-search a {
@@ -396,5 +403,3 @@ body {
         height: 38px;
     }
 }
-
-.header-search-label { flex: 1; color: #617069; letter-spacing: 1.5px; }
