@@ -56,20 +56,22 @@ applyCouponButton.addEventListener("click", function() {
 });
 
 const opcoesPagamento = document.querySelectorAll(".payment-option");
+const qrControl = document.querySelector(".qr-control");
+const downloadBoleto = document.getElementById("download-boleto");
 
-for (let i = 0; i < opcoesPagamento.length; i++) {
-    const opcao = opcoesPagamento[i];
-    const radio = opcao.querySelector("input");
+function atualizarMetodoPagamento() {
+    for (const opcao of opcoesPagamento) {
+        opcao.classList.toggle("selected", opcao.querySelector("input").checked);
+    }
 
-    radio.addEventListener("change", function() {
-        for (let j = 0; j < opcoesPagamento.length; j++) {
-            opcoesPagamento[j].classList.remove("selected");
-        }
-
-        if (radio.checked) {
-            opcao.classList.add("selected");
-        }
-    });
+    const boletoSelecionado = document.querySelector('input[name="payment"]:checked').value === "boleto";
+    qrControl.hidden = boletoSelecionado;
+    downloadBoleto.hidden = !boletoSelecionado;
 }
 
+for (const opcao of opcoesPagamento) {
+    opcao.querySelector("input").addEventListener("change", atualizarMetodoPagamento);
+}
+
+atualizarMetodoPagamento();
 atualizarValores();
